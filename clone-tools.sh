@@ -20,8 +20,7 @@ clone_or_update "rea" "https://github.com/morluto/rea.git"
 clone_or_update "ponytail" "https://github.com/DietrichGebert/ponytail.git"
 clone_or_update "hallmark" "https://github.com/Nutlope/hallmark.git"
 clone_or_update "humanizer" "https://github.com/blader/humanizer.git"
-# Il tool #5 è ambiguo nell'immagine: il link visibile è senlindesign/taste-skill,
-# ma il nome/descrizione mostrati dicono Onyx. Non viene clonato automaticamente.
+clone_or_update "taste" "https://github.com/senlindesign/taste-skill.git"
 clone_or_update "impeccable" "https://github.com/pbakaus/impeccable.git"
 clone_or_update "ui-ux-pro-max" "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git"
 clone_or_update "last-30-days" "https://github.com/mvanhorn/last30days-skill.git"
